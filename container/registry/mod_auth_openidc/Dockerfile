@@ -110,8 +110,8 @@ RUN mkdir -p "$COMANAGE_REGISTRY_DIR/app/Plugin/Oa4mpClient" \
            [ -e "$p" ] || { echo "ERROR: Oa4mpClient is missing $p after prune" >&2; exit 1; }; \
          done
 
-# Deploy DynamoProvisioner plugin version 0.4.0
-ARG CILOGON_DYNAMO_PROVISIONER_PLUGIN_SRC_URL=https://github.com/cilogon/DynamoProvisioner/archive/0.4.0.tar.gz
+# Deploy DynamoProvisioner plugin version 0.4.1
+ARG CILOGON_DYNAMO_PROVISIONER_PLUGIN_SRC_URL=https://github.com/cilogon/DynamoProvisioner/archive/0.4.1.tar.gz
 RUN mkdir -p "$COMANAGE_REGISTRY_DIR/app/Plugin/DynamoProvisioner" \
       && wget -O DynamoProvisioner.tar.gz $CILOGON_DYNAMO_PROVISIONER_PLUGIN_SRC_URL \
       && tar -zxf DynamoProvisioner.tar.gz -C "$COMANAGE_REGISTRY_DIR/app/Plugin/DynamoProvisioner" --strip-components=1 \
